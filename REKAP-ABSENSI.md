@@ -1,6 +1,6 @@
 # 📊 Rekap Absensi Tugas Laravel PKL
 
-_Diperbarui otomatis: 7 Desember 2026_
+_Diperbarui otomatis: 14 Desember 2026_
 
 **Keterangan:** ✅ hadir (terverifikasi) · 🕓 menunggu verifikasi · 📝 izin/sakit · – belum absen
 
